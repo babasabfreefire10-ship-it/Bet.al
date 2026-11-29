@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BET.AL">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/styles.css">
+<title>BET.AL — Sports Demo</title>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">BET<span>.AL</span></a><span class="demo">DEMO MODE</span><button id="loginOpen" class="outline">Hyr</button></header>
+<main>
+<section class="hero"><p class="eyebrow">SPORTS • LIVE EXPERIENCE</p><h1>Sporti fillon këtu.</h1><p>Platformë demonstrimi. Ndeshjet dhe të dhënat janë fiktive.</p></section>
+<div class="tabs"><button class="active">Të gjitha</button><button>Futboll</button><button>Basketboll</button></div>
+<section id="events" class="events"><p>Po ngarkohen ndeshjet…</p></section>
+<section class="notice"><strong>Vetëm demonstrim</strong><p>Nuk ofrohen baste me para reale, depozita apo tërheqje. Funksionet financiare janë të çaktivizuara.</p></section>
+<section id="account" class="account hidden"><h2>Llogaria</h2><p id="accountText"></p><button id="logout" class="outline">Dil</button></section>
+</main>
+<footer>BET.AL © 2026 · DEMO</footer>
+<dialog id="loginDialog"><form id="loginForm"><button type="button" id="closeDialog" class="close">×</button><h2>Hyr në llogari</h2><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Fjalëkalimi<input name="password" type="password" required minlength="12" autocomplete="current-password"></label><button class="primary" type="submit">Hyr</button><p id="loginMessage"></p><small>Regjistrimi dhe hyrja janë vetëm për llogari demo.</small></form></dialog>
+<script src="/app.js"></script>
+</body></html>
